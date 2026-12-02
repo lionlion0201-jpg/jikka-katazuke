@@ -5,7 +5,7 @@
     "coverage": "Submitted and indexed",
     "last_crawl": "2026-11-25T15:07:59Z",
     "google_canonical": "https://jikka-katazuke.net/",
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/about/",
@@ -13,23 +13,23 @@
     "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/affiliate-disclosure/",
     "verdict": "NEUTRAL",
-    "coverage": "Discovered - currently not indexed",
+    "coverage": "URL is unknown to Google",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/privacy-policy/",
     "verdict": "NEUTRAL",
-    "coverage": "URL is unknown to Google",
+    "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/category/dandori/",
@@ -37,7 +37,7 @@
     "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/category/gyousha/",
@@ -45,7 +45,7 @@
     "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/category/kaitori/",
@@ -53,15 +53,15 @@
     "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/category/hokan/",
     "verdict": "NEUTRAL",
-    "coverage": "Discovered - currently not indexed",
+    "coverage": "URL is unknown to Google",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/category/sonogo/",
@@ -69,7 +69,15 @@
     "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
+  },
+  {
+    "url": "https://jikka-katazuke.net/posts/jikka-hon-record-shobun/",
+    "verdict": "NEUTRAL",
+    "coverage": "URL is unknown to Google",
+    "last_crawl": null,
+    "google_canonical": null,
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/jikka-baikyaku-mae-katazuke/",
@@ -77,7 +85,7 @@
     "coverage": "URL is unknown to Google",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/jikka-kottouhin-satei/",
@@ -85,7 +93,7 @@
     "coverage": "Submitted and indexed",
     "last_crawl": "2026-11-25T09:52:54Z",
     "google_canonical": "https://jikka-katazuke.net/posts/jikka-kottouhin-satei/",
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/jikka-akiya-kanri/",
@@ -93,7 +101,7 @@
     "coverage": "Submitted and indexed",
     "last_crawl": "2026-11-25T09:06:13Z",
     "google_canonical": "https://jikka-katazuke.net/posts/jikka-akiya-kanri/",
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/ihin-shashin-album-seiri/",
@@ -101,7 +109,7 @@
     "coverage": "Submitted and indexed",
     "last_crawl": "2026-11-25T03:06:31Z",
     "google_canonical": "https://jikka-katazuke.net/posts/ihin-shashin-album-seiri/",
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/jikka-kimono-shobun/",
@@ -109,7 +117,7 @@
     "coverage": "Submitted and indexed",
     "last_crawl": "2026-11-25T08:19:26Z",
     "google_canonical": "https://jikka-katazuke.net/posts/jikka-kimono-shobun/",
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/jikka-katazuke-kyoudai-buntan/",
@@ -117,7 +125,7 @@
     "coverage": "Submitted and indexed",
     "last_crawl": "2026-11-25T10:22:28Z",
     "google_canonical": "https://jikka-katazuke.net/posts/jikka-katazuke-kyoudai-buntan/",
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/jikka-butsudan-shobun/",
@@ -125,7 +133,7 @@
     "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/enpou-jikka-katazuke/",
@@ -133,7 +141,7 @@
     "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/fuyouhin-kaishuu-ihin-seiri-chigai/",
@@ -141,7 +149,7 @@
     "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/ihin-seiri-gyousha-erabikata/",
@@ -149,7 +157,7 @@
     "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/ihin-seiri-hiyou-kimarikata/",
@@ -157,7 +165,7 @@
     "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/ikkatsu-mitsumori-tsukaikata/",
@@ -165,7 +173,7 @@
     "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/jikka-katazuke-nanikara/",
@@ -173,15 +181,15 @@
     "coverage": "URL is unknown to Google",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/jikka-katazuke-ureru-mono/",
     "verdict": "NEUTRAL",
-    "coverage": "Discovered - currently not indexed",
+    "coverage": "URL is unknown to Google",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/katami-hokan-trunk-room/",
@@ -189,7 +197,7 @@
     "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/katazuketa-jikka-dousuru/",
@@ -197,14 +205,14 @@
     "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   },
   {
     "url": "https://jikka-katazuke.net/posts/seizen-seiri-oya-kirikata/",
     "verdict": "NEUTRAL",
-    "coverage": "URL is unknown to Google",
+    "coverage": "Discovered - currently not indexed",
     "last_crawl": null,
     "google_canonical": null,
-    "checked_at": "2026-12-01T12:23:24.499133+09:00"
+    "checked_at": "2026-12-02T20:28:51.801910+09:00"
   }
 ]

@@ -1,11 +1,38 @@
 [
   {
+    "query": "掛け軸 処分方法",
+    "page": "https://jikka-katazuke.net/posts/jikka-kottouhin-satei/",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 55,
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-29"
+  },
+  {
+    "query": "掛け軸 捨て方",
+    "page": "https://jikka-katazuke.net/posts/jikka-kottouhin-satei/",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 58,
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-29"
+  },
+  {
+    "query": "茶道具 処分",
+    "page": "https://jikka-katazuke.net/posts/jikka-kottouhin-satei/",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 92,
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-29"
+  },
+  {
     "query": "骨董品 処分方法",
     "page": "https://jikka-katazuke.net/posts/jikka-kottouhin-satei/",
     "clicks": 0,
-    "impressions": 4,
-    "position": 47.5,
-    "period_start": "2026-10-31",
-    "period_end": "2026-11-28"
+    "impressions": 6,
+    "position": 47.3,
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-29"
   }
 ]

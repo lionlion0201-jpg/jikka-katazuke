@@ -4,23 +4,31 @@
     "clicks": 0,
     "impressions": 3,
     "position": 2,
-    "period_start": "2026-10-31",
-    "period_end": "2026-11-28"
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-29"
   },
   {
     "page": "https://jikka-katazuke.net/",
     "clicks": 0,
     "impressions": 3,
     "position": 1,
-    "period_start": "2026-10-31",
-    "period_end": "2026-11-28"
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-29"
+  },
+  {
+    "page": "https://jikka-katazuke.net/posts/ihin-shashin-album-seiri/",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 9,
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-29"
   },
   {
     "page": "https://jikka-katazuke.net/posts/jikka-kottouhin-satei/",
     "clicks": 0,
-    "impressions": 4,
-    "position": 47.5,
-    "period_start": "2026-10-31",
-    "period_end": "2026-11-28"
+    "impressions": 9,
+    "position": 54.3,
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-29"
   }
 ]

@@ -3,88 +3,96 @@
     "article": "/",
     "source": "(direct)",
     "affiliate_clicks": 0,
-    "sessions": 93,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "sessions": 94,
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/category/dandori/",
     "source": "(direct)",
     "affiliate_clicks": 0,
-    "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "sessions": 2,
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/category/gyousha/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/category/hokan/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 2,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/enpou-jikka-katazuke/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/fuyouhin-kaishuu-ihin-seiri-chigai/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/ihin-seiri-gyousha-erabikata/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/ihin-seiri-hiyou-kimarikata/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/jikka-katazuke-ureru-mono/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/katami-hokan-trunk-room/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   },
   {
     "article": "/posts/seizen-seiri-oya-kirikata/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-01",
-    "period_end": "2026-12-01"
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
+  },
+  {
+    "article": "/privacy-policy/",
+    "source": "(direct)",
+    "affiliate_clicks": 0,
+    "sessions": 1,
+    "period_start": "2026-11-02",
+    "period_end": "2026-12-02"
   }
 ]
