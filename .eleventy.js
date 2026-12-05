@@ -99,9 +99,9 @@ module.exports = function (eleventyConfig) {
   });
 
   // Amazon の検索ボタンの隣に楽天市場ボタンを足す(lib/rakuten.js)。
-  // lib/rakuten.js の a_id は JP サイト用のため、このサイトをもしもに登録して
-  // 専用の楽天リンクを取得するまで止めておく。
-  if (process.env.ENABLE_RAKUTEN === "1") {
+  // 2026-12-05 にこのサイトをもしもに登録し、専用の a_id に差し替えて有効化した。
+  // 止めたいときは ENABLE_RAKUTEN=0 でビルドする。
+  if (process.env.ENABLE_RAKUTEN !== "0") {
     eleventyConfig.addTransform("rakuten-buttons", function (content, outputPath) {
       return addRakutenButtons(content, (this.page && this.page.outputPath) || outputPath);
     });
