@@ -1,194 +1,210 @@
 [
   {
+    "article": "",
+    "source": "(not set)",
+    "affiliate_clicks": 0,
+    "sessions": 1,
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
+  },
+  {
     "article": "/",
     "source": "(direct)",
     "affiliate_clicks": 0,
-    "sessions": 76,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "sessions": 75,
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/about/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 2,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/affiliate-disclosure/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/category/dandori/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 4,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/category/gyousha/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 4,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/category/hokan/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 2,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/category/kaitori/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 2,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/category/sonogo/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/fuyouhin-kaishuu-ihin-seiri-chigai/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/ihin-seiri-gyousha-erabikata/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 2,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/ihin-seiri-hiyou-kimarikata/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/ihin-shashin-album-seiri/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/jikka-akiya-kanri/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/jikka-butsudan-shobun/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/jikka-katazuke-kyoudai-buntan/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/jikka-katazuke-nanikara/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/jikka-katazuke-ureru-mono/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/jikka-kimono-shobun/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/jikka-shobun-komaru-mono/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
+  },
+  {
+    "article": "/posts/jikka-shokki-shobun/",
+    "source": "google",
+    "affiliate_clicks": 0,
+    "sessions": 1,
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/katami-hokan-trunk-room/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/katazuketa-jikka-dousuru/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/oya-irui-shobun/",
     "source": "(direct)",
     "affiliate_clicks": 0,
-    "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "sessions": 2,
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/posts/seizen-seiri-oya-kirikata/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   },
   {
     "article": "/privacy-policy/",
     "source": "(direct)",
     "affiliate_clicks": 0,
     "sessions": 1,
-    "period_start": "2026-11-10",
-    "period_end": "2026-12-10"
+    "period_start": "2026-11-11",
+    "period_end": "2026-12-11"
   }
 ]
