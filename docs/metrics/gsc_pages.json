@@ -4,87 +4,95 @@
     "clicks": 1,
     "impressions": 2,
     "position": 25,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "page": "https://jikka-katazuke.net/posts/enpou-jikka-katazuke/",
     "clicks": 0,
     "impressions": 1,
     "position": 58,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "page": "https://jikka-katazuke.net/posts/ihin-seiri-gyousha-erabikata/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "position": 96,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "page": "https://jikka-katazuke.net/posts/ihin-seiri-toujitsu-nagare/",
     "clicks": 0,
     "impressions": 1,
     "position": 96,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "page": "https://jikka-katazuke.net/posts/ihin-shashin-album-seiri/",
     "clicks": 0,
     "impressions": 1,
     "position": 9,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "page": "https://jikka-katazuke.net/posts/jikka-hon-record-shobun/",
     "clicks": 0,
     "impressions": 1,
     "position": 11,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "page": "https://jikka-katazuke.net/posts/jikka-katazuke-nanikara/",
     "clicks": 0,
     "impressions": 20,
     "position": 10.8,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
+  },
+  {
+    "page": "https://jikka-katazuke.net/posts/jikka-katazuke-ureru-mono/",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 87.5,
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "page": "https://jikka-katazuke.net/posts/jikka-kottouhin-satei/",
     "clicks": 0,
     "impressions": 10,
     "position": 53.8,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "page": "https://jikka-katazuke.net/posts/jikka-shobun-komaru-mono/",
     "clicks": 0,
     "impressions": 1,
     "position": 51,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "page": "https://jikka-katazuke.net/posts/katami-hokan-trunk-room/",
     "clicks": 0,
     "impressions": 1,
     "position": 5,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "page": "https://jikka-katazuke.net/posts/oya-irui-shobun/",
     "clicks": 0,
     "impressions": 3,
     "position": 3.7,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   }
 ]

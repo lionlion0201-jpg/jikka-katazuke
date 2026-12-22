@@ -1,12 +1,21 @@
 [
   {
+    "query": "実家の片付け 売れるもの",
+    "page": "https://jikka-katazuke.net/posts/jikka-katazuke-ureru-mono/",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 87.5,
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
+  },
+  {
     "query": "掛け軸 処分方法",
     "page": "https://jikka-katazuke.net/posts/jikka-kottouhin-satei/",
     "clicks": 0,
     "impressions": 1,
     "position": 55,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "query": "掛け軸 捨て方",
@@ -14,8 +23,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 58,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "query": "茶道具 処分",
@@ -23,8 +32,8 @@
     "clicks": 0,
     "impressions": 1,
     "position": 92,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "query": "遺品整理 立ち会い",
@@ -32,17 +41,17 @@
     "clicks": 0,
     "impressions": 1,
     "position": 96,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "query": "遺品整理業者 選び方",
     "page": "https://jikka-katazuke.net/posts/ihin-seiri-gyousha-erabikata/",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "position": 96,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   },
   {
     "query": "骨董品 処分方法",
@@ -50,7 +59,7 @@
     "clicks": 0,
     "impressions": 7,
     "position": 47.6,
-    "period_start": "2026-11-21",
-    "period_end": "2026-12-19"
+    "period_start": "2026-11-22",
+    "period_end": "2026-12-20"
   }
 ]
